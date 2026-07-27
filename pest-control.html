@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroHub – Pest Control</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <!-- ====== NAVBAR (Common for all pages) ====== -->
+<nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.png" alt="AgroHub Logo" class="logo me-2">
+      <span class="fw-bold text-success fs-4">AgroHub</span>
+    </a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="farming-guides.html">Guides</a></li>
+        <li class="nav-item"><a class="nav-link" href="crop-details.html">Crops</a></li>
+        <li class="nav-item"><a class="nav-link active" href="pest-control.html">Pest Control</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ====== PAGE HEADER ====== -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h1 class="fw-bold">Pest Control</h1>
+    <p class="text-muted">Identify, prevent, and manage common crop diseases and pests</p>
+  </div>
+</section>
+
+<!-- ====== PEST CONTROL CARDS ====== -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Card 1: Common Diseases -->
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h5>
+              <i class="bi bi-bug text-danger me-2"></i> Common Diseases
+            </h5>
+            <ul>
+              <li>Rice Blast</li>
+              <li>Bacterial Wilt</li>
+              <li>Powdery Mildew</li>
+              <li>Leaf Spot</li>
+              <li>Root Rot</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Organic Treatment -->
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h5>
+              <i class="bi bi-flower1 text-success me-2"></i> Organic Treatment
+            </h5>
+            <ul>
+              <li>Neem oil spray</li>
+              <li>Garlic & chili extract</li>
+              <li>Compost tea</li>
+              <li>Biological predators (ladybugs)</li>
+              <li>Trap crops</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Chemical Control -->
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h5>
+              <i class="bi bi-flask text-warning me-2"></i> Chemical Control
+            </h5>
+            <ul>
+              <li>Fungicides (copper-based)</li>
+              <li>Insecticides (pyrethroids)</li>
+              <li>Herbicides (selective)</li>
+              <li>Follow safety guidelines</li>
+              <li>Rotate chemicals to avoid resistance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Prevention Tips -->
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h5>
+              <i class="bi bi-shield-check text-primary me-2"></i> Prevention Tips
+            </h5>
+            <ul>
+              <li>Crop rotation</li>
+              <li>Proper spacing</li>
+              <li>Healthy soil management</li>
+              <li>Regular field monitoring</li>
+              <li>Clean equipment & seeds</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- ======  FOOTER START====== -->
+<footer class="footer-single-line">
+  <div class="container text-center">
+   
+    <div class="footer-line"></div>
+   
+    <p class="copyright-text">
+      &copy; 2026 <span class="brand-name">AgroHub</span>. 
+      All Rights Reserved.
+    </p>
+  </div>
+</footer>
+<!-- ======  FOOTER END====== -->
+  <button id="backToTop" class="btn btn-success rounded-circle position-fixed bottom-0 end-0 m-4 d-none" style="z-index:999;"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
